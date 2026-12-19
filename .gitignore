@@ -1,5 +1,8 @@
-# Claude Code session data
-.claude/
+# Claude Code: keep local session data out, share the project settings, hook and skills
+.claude/*
+!.claude/settings.json
+!.claude/hooks/
+!.claude/skills/
 
 # Vercel
 .vercel/

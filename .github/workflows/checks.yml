@@ -1,0 +1,23 @@
+name: checks
+
+# Runs scripts/check.sh on every PR and every push to main, with no conditions
+# and no deploy secrets. Branch rules can require the job named "check".
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - run: bash scripts/check.sh

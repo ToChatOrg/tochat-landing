@@ -1,0 +1,7 @@
+# Changes to these files decide what counts as passing. They only block a merge
+# once the branch rules on main require a review from code owners.
+/.github/            @shaharc-ui
+/.claude/            @shaharc-ui
+/scripts/check.sh    @shaharc-ui
+/REVIEW.md           @shaharc-ui
+/vercel.json         @shaharc-ui
